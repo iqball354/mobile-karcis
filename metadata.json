@@ -1,0 +1,8 @@
+{
+  "name": "KarcisWisata Pro",
+  "description": "Aplikasi manajemen tiket wisata mobile-first untuk kasir dan admin dengan fitur scan QR, cetak struk, dan laporan statistik.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
